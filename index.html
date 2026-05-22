@@ -1,0 +1,903 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="lilccino – Das gemütliche Familiencafé in Stuttgart Weilimdorf. Specialty Coffee, hausgemachte Leckereien und ein liebevoller Spielbereich für die ganze Familie.">
+  <title>lilccino – Familiencafé Stuttgart Weilimdorf</title>
+  <link rel="stylesheet" href="main.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,700&family=Pacifico&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Mobile nav overlay -->
+  <div class="nav-overlay" id="navOverlay"></div>
+
+  <!-- ═══════════════════════════════════════════
+       NAVBAR
+  ═══════════════════════════════════════════ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-cup">
+          <svg viewBox="0 0 28 24" width="28" height="24" xmlns="http://www.w3.org/2000/svg">
+            <path d="M4,10 L6,22 L22,22 L24,10 Z" fill="#FF7B54"/>
+            <rect x="3" y="7" width="22" height="5" rx="2.5" fill="#E85D30"/>
+            <path d="M23,12 Q28,12 28,17 Q28,22 23,22" fill="none" stroke="#E85D30" stroke-width="2.5" stroke-linecap="round"/>
+            <ellipse cx="13.5" cy="10" rx="10" ry="3" fill="#FFF5E4"/>
+          </svg>
+        </span>
+        <span class="logo-lil">lil</span><span class="logo-ccino">ccino</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Menü öffnen">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">Über uns</a></li>
+        <li><a href="#angebote">Angebote</a></li>
+        <li><a href="#menu">Menü</a></li>
+        <li><a href="#gallery">Galerie</a></li>
+        <li><a href="#info">Öffnungszeiten</a></li>
+        <li><a href="#contact" class="nav-cta">Kontakt</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════════════════════
+       HERO
+  ═══════════════════════════════════════════ -->
+  <section class="hero" id="home">
+
+    <!-- Floating background bubbles -->
+    <div class="hero-bubbles" aria-hidden="true">
+      <div class="bubble b1"></div>
+      <div class="bubble b2"></div>
+      <div class="bubble b3"></div>
+      <div class="bubble b4"></div>
+      <div class="bubble b5"></div>
+      <div class="bubble b6"></div>
+      <div class="bubble b7"></div>
+    </div>
+
+    <!-- Floating decorative icons -->
+    <div class="hero-sparkles" aria-hidden="true">
+      <span class="sparkle s1">✦</span>
+      <span class="sparkle s2">♥</span>
+      <span class="sparkle s3">✦</span>
+      <span class="sparkle s4">☕</span>
+      <span class="sparkle s5">✦</span>
+      <span class="sparkle s6">♥</span>
+    </div>
+
+    <div class="hero-inner">
+      <!-- Left: Text content -->
+      <div class="hero-text">
+        <p class="hero-eyebrow">Willkommen bei</p>
+        <h1 class="hero-title">
+          <span class="ht-lil">lil</span><span class="ht-ccino">ccino</span>
+        </h1>
+        <p class="hero-subtitle">Das gemütliche Familiencafé in Stuttgart&#8209;Weilimdorf — wo sich kleine <em>und</em> große Herzen zu Hause fühlen.</p>
+        <div class="hero-chips">
+          <span class="chip chip-coral">☕ Specialty Coffee</span>
+          <span class="chip chip-mint">🧸 Spielbereich</span>
+          <span class="chip chip-yellow">🍰 Hausgemachtes</span>
+        </div>
+        <div class="hero-actions">
+          <a href="#about" class="btn btn-primary">Mehr erfahren</a>
+          <a href="#contact" class="btn btn-outline">Tisch reservieren</a>
+        </div>
+      </div>
+
+      <!-- Right: Cup illustration -->
+      <div class="hero-illustration" aria-hidden="true">
+        <div class="cup-wrapper">
+          <!-- Steam trails -->
+          <div class="steam-group">
+            <svg class="steam-svg" viewBox="0 0 80 60" xmlns="http://www.w3.org/2000/svg">
+              <path class="steam steam-a" d="M20,55 Q14,38 20,22 Q26,38 20,55" fill="none" stroke="#FF7B54" stroke-width="3" stroke-linecap="round"/>
+              <path class="steam steam-b" d="M40,58 Q34,38 40,20 Q46,38 40,58" fill="none" stroke="#FF7B54" stroke-width="3" stroke-linecap="round"/>
+              <path class="steam steam-c" d="M60,55 Q54,38 60,22 Q66,38 60,55" fill="none" stroke="#FF7B54" stroke-width="3" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <!-- Big cup SVG -->
+          <svg class="big-cup" viewBox="0 0 200 170" xmlns="http://www.w3.org/2000/svg">
+            <!-- Saucer -->
+            <ellipse cx="100" cy="158" rx="82" ry="10" fill="#E8D4C0" opacity="0.5"/>
+            <!-- Cup body -->
+            <path d="M30,80 L40,148 L160,148 L170,80 Z" rx="8" fill="#FF7B54"/>
+            <!-- Cup rim -->
+            <rect x="26" y="73" width="148" height="16" rx="8" fill="#E85D30"/>
+            <!-- Handle -->
+            <path d="M162,92 Q192,92 192,112 Q192,132 162,132" fill="none" stroke="#E85D30" stroke-width="13" stroke-linecap="round"/>
+            <!-- Foam surface -->
+            <ellipse cx="100" cy="79" rx="68" ry="12" fill="#FFF5E4"/>
+            <!-- Foam swirl -->
+            <path d="M60,79 Q80,72 100,79 Q120,86 140,79" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" opacity="0.6"/>
+            <!-- Foam blobs -->
+            <circle cx="72" cy="78" r="8" fill="white" opacity="0.55"/>
+            <circle cx="100" cy="75" r="11" fill="white" opacity="0.65"/>
+            <circle cx="128" cy="78" r="8" fill="white" opacity="0.55"/>
+            <circle cx="86" cy="82" r="6" fill="white" opacity="0.4"/>
+            <circle cx="114" cy="82" r="6" fill="white" opacity="0.4"/>
+            <!-- Heart latte art -->
+            <path d="M88,79 Q88,72 94,72 Q100,72 100,78 Q100,72 106,72 Q112,72 112,79 Q112,86 100,94 Q88,86 88,79" fill="#FF7B54" opacity="0.35"/>
+          </svg>
+          <!-- Orbiting elements -->
+          <div class="cup-orbit orbit-1">🌟</div>
+          <div class="cup-orbit orbit-2">☕</div>
+          <div class="cup-orbit orbit-3">♥</div>
+          <div class="cup-orbit orbit-4">🧸</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Wave bottom -->
+    <div class="hero-wave" aria-hidden="true">
+      <svg viewBox="0 0 1440 90" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+        <path d="M0,45 C240,90 480,0 720,45 C960,90 1200,15 1440,45 L1440,90 L0,90 Z" fill="#FFF8F0"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       ÜBER UNS
+  ═══════════════════════════════════════════ -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-grid">
+
+        <!-- Illustration / image -->
+        <div class="about-visual fade-in">
+          <div class="about-img-wrap">
+            <svg viewBox="0 0 320 300" class="about-svg" xmlns="http://www.w3.org/2000/svg">
+              <!-- bg circle -->
+              <circle cx="160" cy="150" r="140" fill="#FFE8D9"/>
+              <!-- Table -->
+              <rect x="60" y="180" width="200" height="12" rx="6" fill="#C4A8D4" opacity="0.6"/>
+              <rect x="90" y="192" width="12" height="50" rx="6" fill="#C4A8D4" opacity="0.5"/>
+              <rect x="218" y="192" width="12" height="50" rx="6" fill="#C4A8D4" opacity="0.5"/>
+              <!-- Cup on table -->
+              <rect x="135" y="148" width="50" height="34" rx="7" fill="#FF7B54"/>
+              <rect x="131" y="141" width="58" height="12" rx="6" fill="#E85D30"/>
+              <path d="M183,152 Q194,152 194,162 Q194,172 183,172" fill="none" stroke="#E85D30" stroke-width="5" stroke-linecap="round"/>
+              <ellipse cx="160" cy="141" rx="26" ry="6" fill="#FFF5E4" opacity="0.9"/>
+              <!-- Steam above cup -->
+              <path class="about-steam-1" d="M148,138 Q143,124 148,112" fill="none" stroke="#FF7B54" stroke-width="2.5" stroke-linecap="round" opacity="0.6"/>
+              <path class="about-steam-2" d="M160,136 Q155,120 160,108" fill="none" stroke="#FF7B54" stroke-width="2.5" stroke-linecap="round" opacity="0.6"/>
+              <path class="about-steam-3" d="M172,138 Q167,124 172,112" fill="none" stroke="#FF7B54" stroke-width="2.5" stroke-linecap="round" opacity="0.6"/>
+              <!-- Mom: body -->
+              <rect x="126" y="80" width="68" height="75" rx="22" fill="#8BC4A8"/>
+              <!-- Mom: head -->
+              <circle cx="160" cy="62" r="30" fill="#C4A8D4"/>
+              <!-- Mom: hair -->
+              <path d="M132,50 Q135,28 160,26 Q185,28 188,50 Q195,42 190,30 Q178,10 160,10 Q142,10 130,30 Q125,42 132,50" fill="#7B5E45"/>
+              <!-- Mom: face -->
+              <circle cx="151" cy="62" r="3" fill="#7B5E45"/>
+              <circle cx="169" cy="62" r="3" fill="#7B5E45"/>
+              <path d="M151,74 Q160,81 169,74" fill="none" stroke="#7B5E45" stroke-width="2.5" stroke-linecap="round"/>
+              <!-- Child left -->
+              <circle cx="102" cy="115" r="22" fill="#FFD166"/>
+              <rect x="84" y="135" width="36" height="48" rx="14" fill="#FFD166" opacity="0.85"/>
+              <!-- Child left face -->
+              <circle cx="95" cy="114" r="2.5" fill="#7B5E45"/>
+              <circle cx="109" cy="114" r="2.5" fill="#7B5E45"/>
+              <path d="M95,124 Q102,130 109,124" fill="none" stroke="#7B5E45" stroke-width="2" stroke-linecap="round"/>
+              <!-- Child right -->
+              <circle cx="218" cy="115" r="22" fill="#C4A8D4"/>
+              <rect x="200" y="135" width="36" height="48" rx="14" fill="#C4A8D4" opacity="0.85"/>
+              <!-- Child right face -->
+              <circle cx="211" cy="114" r="2.5" fill="#7B5E45"/>
+              <circle cx="225" cy="114" r="2.5" fill="#7B5E45"/>
+              <path d="M211,124 Q218,130 225,124" fill="none" stroke="#7B5E45" stroke-width="2" stroke-linecap="round"/>
+              <!-- Decorations -->
+              <text x="45" y="75" font-size="22" fill="#FFD166" opacity="0.8">✦</text>
+              <text x="256" y="70" font-size="18" fill="#8BC4A8" opacity="0.8">✦</text>
+              <text x="50" y="220" font-size="16" fill="#C4A8D4" opacity="0.8">♥</text>
+              <text x="262" y="225" font-size="16" fill="#FF7B54" opacity="0.8">♥</text>
+              <text x="155" y="264" font-size="14" fill="#FFD166" opacity="0.7">✦ ♥ ✦</text>
+            </svg>
+          </div>
+          <div class="about-badge">
+            <span class="badge-icon">💛</span>
+            <p>Gegründet mit<br><strong>Herzblut</strong></p>
+          </div>
+        </div>
+
+        <!-- Text content -->
+        <div class="about-content fade-in">
+          <span class="label">Unsere Geschichte</span>
+          <h2 class="section-title">Aus Liebe zur Familie geboren</h2>
+          <p class="about-text">
+            <strong>lilccino</strong> ist mehr als ein Café — es ist ein Ort, an dem Familien sich <em>wirklich</em> willkommen fühlen.
+            Gegründet von einer Stuttgarter Mutter zweier Kinder, die selbst wusste, wie schwer es manchmal ist,
+            einen entspannten Kaffee zu genießen und gleichzeitig die Kinder glücklich zu halten.
+          </p>
+          <p class="about-text">
+            Der Name sagt alles: <strong>"lil"</strong> für die Kleinen, <strong>"ccino"</strong> für den
+            perfekten Cappuccino. Hier trifft sich, wer das Beste aus beiden Welten liebt.
+          </p>
+          <div class="about-values">
+            <div class="value-row">
+              <div class="value-item">
+                <span class="value-icon vi-coral">☕</span>
+                <div>
+                  <strong>Für Eltern</strong>
+                  <p>Specialty Coffee in ruhiger Atmosphäre</p>
+                </div>
+              </div>
+              <div class="value-item">
+                <span class="value-icon vi-mint">🧸</span>
+                <div>
+                  <strong>Für Kinder</strong>
+                  <p>Spielspaß und Entdeckerfreude</p>
+                </div>
+              </div>
+              <div class="value-item">
+                <span class="value-icon vi-yellow">💛</span>
+                <div>
+                  <strong>Für alle</strong>
+                  <p>Hausgemachtes mit echtem Herzblut</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <a href="#contact" class="btn btn-primary">Jetzt besuchen</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       ANGEBOTE / FEATURES
+  ═══════════════════════════════════════════ -->
+  <section class="features" id="angebote">
+    <div class="features-bg" aria-hidden="true">
+      <svg viewBox="0 0 1440 60" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none" class="wave-top">
+        <path d="M0,30 C360,60 720,0 1080,30 C1260,45 1380,35 1440,30 L1440,0 L0,0 Z" fill="#FFF8F0"/>
+      </svg>
+      <svg viewBox="0 0 1440 60" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none" class="wave-bottom">
+        <path d="M0,30 C360,0 720,60 1080,30 C1260,15 1380,25 1440,30 L1440,60 L0,60 Z" fill="#FFF8F0"/>
+      </svg>
+    </div>
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="label">Was wir bieten</span>
+        <h2 class="section-title">Alles für eine unvergessliche Zeit</h2>
+        <p class="section-desc">lilccino ist der perfekte Treffpunkt für Familien — ein Ort voller Wärme, Kreativität und richtig gutem Kaffee.</p>
+      </div>
+      <div class="features-grid">
+        <article class="feature-card fc-coral fade-in">
+          <div class="fc-icon">
+            <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+              <rect x="8" y="32" width="20" height="20" rx="5" fill="white" opacity="0.9"/>
+              <rect x="34" y="32" width="20" height="20" rx="5" fill="white" opacity="0.75"/>
+              <rect x="21" y="10" width="20" height="20" rx="5" fill="white" opacity="0.85"/>
+              <text x="12.5" y="46" font-size="11" font-family="Nunito, sans-serif" fill="#FF7B54" font-weight="800">A</text>
+              <text x="38.5" y="46" font-size="11" font-family="Nunito, sans-serif" fill="#FF7B54" font-weight="800">B</text>
+              <text x="26" y="24" font-size="11" font-family="Nunito, sans-serif" fill="#FF7B54" font-weight="800">C</text>
+            </svg>
+          </div>
+          <h3>Spielbereich</h3>
+          <p>Liebevoll gestaltetes Spielparadies mit altersgerechtem Spielzeug, Büchern, Mal- und Bastelmaterialien.</p>
+        </article>
+
+        <article class="feature-card fc-mint fade-in">
+          <div class="fc-icon">
+            <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+              <path d="M32,54 L10,34 Q4,24 12,17 Q20,10 28,20 L32,26 L36,20 Q44,10 52,17 Q60,24 54,34 Z" fill="white" opacity="0.85"/>
+              <circle cx="22" cy="28" r="5" fill="#8BC4A8"/>
+              <circle cx="42" cy="28" r="5" fill="#8BC4A8"/>
+              <rect x="18" y="32" width="9" height="13" rx="4.5" fill="#8BC4A8"/>
+              <rect x="37" y="32" width="9" height="13" rx="4.5" fill="#8BC4A8"/>
+            </svg>
+          </div>
+          <h3>Eltern-Treff</h3>
+          <p>Trefft andere Eltern, tauscht euch aus und knüpft Freundschaften — bei gutem Kaffee und echter Wärme.</p>
+        </article>
+
+        <article class="feature-card fc-yellow fade-in">
+          <div class="fc-icon">
+            <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+              <rect x="10" y="32" width="44" height="24" rx="6" fill="white" opacity="0.85"/>
+              <rect x="7" y="25" width="50" height="12" rx="6" fill="white" opacity="0.7"/>
+              <rect x="20" y="14" width="7" height="14" rx="3.5" fill="white" opacity="0.9"/>
+              <rect x="37" y="14" width="7" height="14" rx="3.5" fill="white" opacity="0.9"/>
+              <ellipse cx="23.5" cy="12" rx="4" ry="5" fill="#FFD166" opacity="0.8"/>
+              <ellipse cx="40.5" cy="12" rx="4" ry="5" fill="#FFD166" opacity="0.8"/>
+            </svg>
+          </div>
+          <h3>Kindergeburtstage</h3>
+          <p>Feiert besondere Momente bei uns — liebevoll organisierte Geburtstagsfeiern nach euren Wünschen.</p>
+        </article>
+
+        <article class="feature-card fc-lavender fade-in">
+          <div class="fc-icon">
+            <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12,22 L16,50 L48,50 L52,22 Z" fill="white" opacity="0.85"/>
+              <rect x="9" y="16" width="46" height="10" rx="5" fill="white" opacity="0.7"/>
+              <path d="M50,28 Q60,28 60,36 Q60,44 50,44" fill="none" stroke="white" stroke-width="7" stroke-linecap="round" opacity="0.8"/>
+              <path d="M24,32 Q24,26 30,26 Q32,26 32,30 Q32,26 34,26 Q40,26 40,32 Q40,38 32,44 Q24,38 24,32" fill="#C4A8D4" opacity="0.7"/>
+            </svg>
+          </div>
+          <h3>Specialty Coffee</h3>
+          <p>Von cremigem Cappuccino bis zu erfrischenden Kaltgetränken — handgefertigte Drinks für Kaffeeliebhaber.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       MENÜ
+  ═══════════════════════════════════════════ -->
+  <section class="menu-section" id="menu">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="label">Unsere Karte</span>
+        <h2 class="section-title">Kleines Menü, große Freude</h2>
+        <p class="section-desc">Hausgemachtes mit Liebe — von frisch gebackenem Kuchen bis zum perfekten Flat White.</p>
+      </div>
+
+      <div class="menu-tabs fade-in">
+        <button class="menu-tab active" data-tab="kaffee">
+          <span>☕</span> Kaffee & Tee
+        </button>
+        <button class="menu-tab" data-tab="kinder">
+          <span>🧃</span> Für Kinder
+        </button>
+        <button class="menu-tab" data-tab="essen">
+          <span>🍰</span> Essen & Snacks
+        </button>
+      </div>
+
+      <div class="menu-content active" id="tab-kaffee">
+        <div class="menu-grid">
+          <div class="menu-item fade-in">
+            <span class="menu-emoji">☕</span>
+            <div class="menu-info">
+              <h4>Cappuccino</h4>
+              <p>Cremig & perfekt ausbalanciert</p>
+            </div>
+            <span class="menu-price">3,80 €</span>
+          </div>
+          <div class="menu-item fade-in">
+            <span class="menu-emoji">🥛</span>
+            <div class="menu-info">
+              <h4>Flat White</h4>
+              <p>Doppelter Espresso, samtige Milch</p>
+            </div>
+            <span class="menu-price">4,20 €</span>
+          </div>
+          <div class="menu-item fade-in">
+            <span class="menu-emoji">🍵</span>
+            <div class="menu-info">
+              <h4>Matcha Latte</h4>
+              <p>Japanischer Matcha, Hafermilch</p>
+            </div>
+            <span class="menu-price">4,50 €</span>
+          </div>
+          <div class="menu-item fade-in">
+            <span class="menu-emoji">🫖</span>
+            <div class="menu-info">
+              <h4>Bio-Tee</h4>
+              <p>Auswahl aus 8 verschiedenen Sorten</p>
+            </div>
+            <span class="menu-price">3,20 €</span>
+          </div>
+          <div class="menu-item fade-in">
+            <span class="menu-emoji">🧋</span>
+            <div class="menu-info">
+              <h4>Iced Latte</h4>
+              <p>Erfrischend kalt, cremig</p>
+            </div>
+            <span class="menu-price">4,80 €</span>
+          </div>
+          <div class="menu-item fade-in">
+            <span class="menu-emoji">🍫</span>
+            <div class="menu-info">
+              <h4>Heiße Schokolade</h4>
+              <p>Hausgemacht, extra cremig</p>
+            </div>
+            <span class="menu-price">3,80 €</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-content" id="tab-kinder">
+        <div class="menu-grid">
+          <div class="menu-item fade-in">
+            <span class="menu-emoji">🥛</span>
+            <div class="menu-info">
+              <h4>Lilccino ⭐</h4>
+              <p>Unser Kinder-Cappuccino mit Milchschaum</p>
+            </div>
+            <span class="menu-price">2,80 €</span>
+          </div>
+          <div class="menu-item fade-in">
+            <span class="menu-emoji">🍓</span>
+            <div class="menu-info">
+              <h4>Frucht-Smoothie</h4>
+              <p>Frische Früchte der Saison</p>
+            </div>
+            <span class="menu-price">3,50 €</span>
+          </div>
+          <div class="menu-item fade-in">
+            <span class="menu-emoji">🍫</span>
+            <div class="menu-info">
+              <h4>Kinder-Kakao</h4>
+              <p>Warm & süß, mit Marshmallows</p>
+            </div>
+            <span class="menu-price">2,80 €</span>
+          </div>
+          <div class="menu-item fade-in">
+            <span class="menu-emoji">🧃</span>
+            <div class="menu-info">
+              <h4>Bio-Fruchtsaft</h4>
+              <p>Apfel, Orange oder Multivitamin</p>
+            </div>
+            <span class="menu-price">2,20 €</span>
+          </div>
+          <div class="menu-item fade-in">
+            <span class="menu-emoji">🫗</span>
+            <div class="menu-info">
+              <h4>Stilles Wasser</h4>
+              <p>Regional, für Groß und Klein</p>
+            </div>
+            <span class="menu-price">1,80 €</span>
+          </div>
+          <div class="menu-item fade-in">
+            <span class="menu-emoji">🍹</span>
+            <div class="menu-info">
+              <h4>Kinder-Limonade</h4>
+              <p>Hausgemacht, zuckereduziert</p>
+            </div>
+            <span class="menu-price">2,50 €</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-content" id="tab-essen">
+        <div class="menu-grid">
+          <div class="menu-item fade-in">
+            <span class="menu-emoji">🍰</span>
+            <div class="menu-info">
+              <h4>Hausgemachter Kuchen</h4>
+              <p>Täglich frisch, wechselnde Sorten</p>
+            </div>
+            <span class="menu-price">3,50 €</span>
+          </div>
+          <div class="menu-item fade-in">
+            <span class="menu-emoji">🥐</span>
+            <div class="menu-info">
+              <h4>Croissant</h4>
+              <p>Butterig & frisch gebacken</p>
+            </div>
+            <span class="menu-price">2,80 €</span>
+          </div>
+          <div class="menu-item fade-in">
+            <span class="menu-emoji">🧇</span>
+            <div class="menu-info">
+              <h4>Mini-Waffeln</h4>
+              <p>Mit Früchten & Puderzucker</p>
+            </div>
+            <span class="menu-price">4,50 €</span>
+          </div>
+          <div class="menu-item fade-in">
+            <span class="menu-emoji">🍌</span>
+            <div class="menu-info">
+              <h4>Kinder-Snackbox</h4>
+              <p>Obst, Gemüsesticks & kleine Leckereien</p>
+            </div>
+            <span class="menu-price">3,20 €</span>
+          </div>
+          <div class="menu-item fade-in">
+            <span class="menu-emoji">🧁</span>
+            <div class="menu-info">
+              <h4>Muffin</h4>
+              <p>Schokolade oder Blaubeere</p>
+            </div>
+            <span class="menu-price">2,50 €</span>
+          </div>
+          <div class="menu-item fade-in">
+            <span class="menu-emoji">🥪</span>
+            <div class="menu-info">
+              <h4>Belegtes Sandwich</h4>
+              <p>Frisch zubereitet, nach Wahl</p>
+            </div>
+            <span class="menu-price">5,50 €</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       SPIELBEREICH
+  ═══════════════════════════════════════════ -->
+  <section class="spielbereich" id="spielbereich">
+    <div class="container">
+      <div class="spielbereich-grid">
+        <div class="spiel-content fade-in">
+          <span class="label">Für die Kleinen</span>
+          <h2 class="section-title">Ein Paradies zum Spielen & Entdecken</h2>
+          <p>Unser Spielbereich ist liebevoll gestaltet und bietet Kindern von 0 bis 8 Jahren eine sichere, bunte Welt zum Erkunden — damit Eltern entspannt ihren Kaffee genießen können.</p>
+          <ul class="spiel-list">
+            <li><span class="spiel-icon">🎨</span><span>Mal- und Bastelecke mit Materialien</span></li>
+            <li><span class="spiel-icon">📚</span><span>Kinderbücher und Brettspiele</span></li>
+            <li><span class="spiel-icon">🧸</span><span>Altersgerechtes Spielzeug</span></li>
+            <li><span class="spiel-icon">🛋️</span><span>Kuschelecke für die Kleinsten</span></li>
+            <li><span class="spiel-icon">🚿</span><span>Wickelraum & separate Kindertoilette</span></li>
+            <li><span class="spiel-icon">🚼</span><span>Hochstühle & Kindersitzerhöhungen</span></li>
+          </ul>
+        </div>
+        <div class="spiel-visual fade-in">
+          <div class="play-bubbles">
+            <div class="play-bub pb-1">
+              <span>🎨</span>
+              <p>Basteln</p>
+            </div>
+            <div class="play-bub pb-2">
+              <span>📚</span>
+              <p>Lesen</p>
+            </div>
+            <div class="play-bub pb-3">
+              <span>🧸</span>
+              <p>Spielen</p>
+            </div>
+            <div class="play-bub pb-4">
+              <span>🎵</span>
+              <p>Musik</p>
+            </div>
+            <div class="play-center">
+              <span>🌟</span>
+              <strong>Spaß<br>für alle!</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       GALERIE
+  ═══════════════════════════════════════════ -->
+  <section class="gallery" id="gallery">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="label">Galerie</span>
+        <h2 class="section-title">Einblicke ins lilccino</h2>
+        <p class="section-desc">Schaut euch bei uns um — gemütlich, bunt und voller Leben.</p>
+      </div>
+      <div class="gallery-grid fade-in">
+        <div class="gal-item gi-tall">
+          <div class="gal-ph" style="background: linear-gradient(145deg, #FFD5C2 0%, #FF7B54 100%)">
+            <span>☕</span><p>Specialty Coffee</p>
+          </div>
+        </div>
+        <div class="gal-item">
+          <div class="gal-ph" style="background: linear-gradient(145deg, #C8E8DC 0%, #8BC4A8 100%)">
+            <span>🧸</span><p>Spielbereich</p>
+          </div>
+        </div>
+        <div class="gal-item">
+          <div class="gal-ph" style="background: linear-gradient(145deg, #FFF0B8 0%, #FFD166 100%)">
+            <span>🍰</span><p>Köstlichkeiten</p>
+          </div>
+        </div>
+        <div class="gal-item gi-wide">
+          <div class="gal-ph" style="background: linear-gradient(145deg, #EAE0F5 0%, #C4A8D4 100%)">
+            <span>🎂</span><p>Geburtstagsfeiern</p>
+          </div>
+        </div>
+        <div class="gal-item">
+          <div class="gal-ph" style="background: linear-gradient(145deg, #FFD5C2 0%, #C4A8D4 100%)">
+            <span>👨‍👩‍👧‍👦</span><p>Familien</p>
+          </div>
+        </div>
+        <div class="gal-item">
+          <div class="gal-ph" style="background: linear-gradient(145deg, #C8E8DC 0%, #FFD166 100%)">
+            <span>🌟</span><p>Besondere Momente</p>
+          </div>
+        </div>
+      </div>
+      <div class="gallery-cta fade-in">
+        <p>Mehr Einblicke auf Instagram</p>
+        <a href="https://www.instagram.com/lilccino_/" target="_blank" rel="noopener" class="btn btn-instagram">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+          @lilccino_
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       ÖFFNUNGSZEITEN + ORT
+  ═══════════════════════════════════════════ -->
+  <section class="info-section" id="info">
+    <div class="container">
+      <div class="info-grid">
+
+        <div class="info-card fade-in">
+          <div class="info-icon-wrap ic-coral">🕐</div>
+          <h3>Öffnungszeiten</h3>
+          <table class="hours-table">
+            <tr><td>Di – Fr</td><td><strong>9:00 – 18:00</strong></td></tr>
+            <tr><td>Samstag</td><td><strong>9:00 – 17:00</strong></td></tr>
+            <tr><td>Sonntag</td><td><strong>10:00 – 16:00</strong></td></tr>
+            <tr class="closed-row"><td>Montag</td><td><strong>Ruhetag</strong></td></tr>
+          </table>
+          <p class="info-note">* Öffnungszeiten können variieren. Aktuelle Infos auf Instagram.</p>
+        </div>
+
+        <div class="info-card fade-in">
+          <div class="info-icon-wrap ic-mint">📍</div>
+          <h3>Wo ihr uns findet</h3>
+          <p class="location-name"><strong>lilccino Familiencafé</strong></p>
+          <p class="location-addr">Stuttgart-Weilimdorf<br>Baden-Württemberg</p>
+          <div class="loc-chips">
+            <span>🚗 Parkplätze</span>
+            <span>🚌 ÖPNV</span>
+            <span>♿ Barrierefrei</span>
+            <span>🚼 Wickelraum</span>
+          </div>
+          <div class="map-box">
+            <span>🗺️</span>
+            <div>
+              <p>Stuttgart-Weilimdorf</p>
+              <small>Karte folgt in Kürze</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="info-card fade-in">
+          <div class="info-icon-wrap ic-yellow">💬</div>
+          <h3>Kontakt</h3>
+          <div class="contact-links">
+            <a href="https://www.instagram.com/lilccino_/" target="_blank" rel="noopener" class="clink clink-ig">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+              @lilccino_
+            </a>
+            <a href="mailto:hallo@lilccino.de" class="clink clink-mail">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M2,8 L12,14 L22,8"/></svg>
+              hallo@lilccino.de
+            </a>
+          </div>
+          <div class="reserve-box">
+            <p>Geburtstag oder Reservierung?</p>
+            <a href="#contact" class="btn btn-primary btn-sm">Jetzt anfragen</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       KONTAKTFORMULAR
+  ═══════════════════════════════════════════ -->
+  <section class="contact-section" id="contact">
+    <div class="contact-wave" aria-hidden="true">
+      <svg viewBox="0 0 1440 70" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+        <path d="M0,35 C480,70 960,0 1440,35 L1440,0 L0,0 Z" fill="#FFF8F0"/>
+      </svg>
+    </div>
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="label label-white">Schreibt uns</span>
+        <h2 class="section-title st-white">Wir freuen uns von euch zu hören</h2>
+        <p class="section-desc sd-white">Reservierungen, Anfragen, Kindergeburtstage — schreibt uns einfach!</p>
+      </div>
+      <div class="contact-grid">
+        <form class="contact-form fade-in" id="contactForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Euer Name" required>
+            </div>
+            <div class="form-group">
+              <label for="email">E-Mail</label>
+              <input type="email" id="email" name="email" placeholder="eure@email.de" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="subject">Betreff</label>
+            <select id="subject" name="subject">
+              <option value="">Wählt einen Betreff ...</option>
+              <option value="reservierung">Tischreservierung</option>
+              <option value="geburtstag">Kindergeburtstag</option>
+              <option value="event">Event anfragen</option>
+              <option value="sonstiges">Sonstiges</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Nachricht</label>
+            <textarea id="message" name="message" rows="5" placeholder="Eure Nachricht an uns ..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full" id="submitBtn">Nachricht senden ✦</button>
+        </form>
+        <div class="contact-deco fade-in">
+          <svg viewBox="0 0 220 200" class="heart-svg" xmlns="http://www.w3.org/2000/svg">
+            <path d="M110,180 L20,90 Q3,60 28,38 Q53,16 80,45 L110,78 L140,45 Q167,16 192,38 Q217,60 200,90 Z" fill="white" opacity="0.12"/>
+            <path d="M110,165 L28,84 Q14,58 35,39 Q56,20 78,46 L110,80 L142,46 Q164,20 185,39 Q206,58 192,84 Z" fill="white" opacity="0.2"/>
+            <!-- Cup inside heart -->
+            <rect x="82" y="103" width="56" height="40" rx="9" fill="white" opacity="0.9"/>
+            <rect x="79" y="95" width="62" height="12" rx="6" fill="white" opacity="0.7"/>
+            <path d="M137,105 Q147,105 147,116 Q147,127 137,127" fill="none" stroke="white" stroke-width="5" stroke-linecap="round" opacity="0.75"/>
+            <ellipse cx="110" cy="95" rx="27" ry="7" fill="white" opacity="0.4"/>
+            <path class="heart-steam-1" d="M96,91 Q91,76 96,63" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" opacity="0.55"/>
+            <path class="heart-steam-2" d="M110,89 Q105,72 110,59" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" opacity="0.55"/>
+            <path class="heart-steam-3" d="M124,91 Q119,76 124,63" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" opacity="0.55"/>
+            <text x="28" y="50" font-size="20" fill="white" opacity="0.5">✦</text>
+            <text x="170" y="56" font-size="16" fill="white" opacity="0.5">✦</text>
+            <text x="35" y="160" font-size="14" fill="white" opacity="0.4">♥</text>
+            <text x="170" y="165" font-size="14" fill="white" opacity="0.4">♥</text>
+          </svg>
+          <div class="contact-social-card">
+            <h3>Folgt uns auf Instagram</h3>
+            <p>Neuigkeiten, süße Momente und Angebote aus dem lilccino — täglich frisch.</p>
+            <a href="https://www.instagram.com/lilccino_/" target="_blank" rel="noopener" class="btn btn-white-outline">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+              @lilccino_
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="footer-wave" aria-hidden="true">
+      <svg viewBox="0 0 1440 70" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+        <path d="M0,35 C360,70 720,0 1080,35 C1260,52 1380,44 1440,35 L1440,0 L0,0 Z" fill="#FF7B54"/>
+      </svg>
+    </div>
+    <div class="footer-body">
+      <div class="footer-brand">
+        <div class="f-logo">
+          <span class="logo-lil">lil</span><span class="logo-ccino">ccino</span>
+        </div>
+        <p>Das gemütliche Familiencafé in Stuttgart-Weilimdorf.</p>
+        <a href="https://www.instagram.com/lilccino_/" target="_blank" rel="noopener" class="footer-ig" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+        </a>
+      </div>
+      <div class="footer-nav">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="#home">Startseite</a></li>
+          <li><a href="#about">Über uns</a></li>
+          <li><a href="#angebote">Angebote</a></li>
+          <li><a href="#menu">Menü</a></li>
+          <li><a href="#contact">Kontakt</a></li>
+        </ul>
+      </div>
+      <div class="footer-hours">
+        <h4>Öffnungszeiten</h4>
+        <ul>
+          <li>Di – Fr: 9:00 – 18:00</li>
+          <li>Samstag: 9:00 – 17:00</li>
+          <li>Sonntag: 10:00 – 16:00</li>
+          <li>Montag: Ruhetag</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2024 lilccino Familiencafé Stuttgart · <a href="#">Impressum</a> · <a href="#">Datenschutz</a></p>
+      <p class="footer-heart">Made with ♥ in Stuttgart</p>
+    </div>
+  </footer>
+
+  <!-- ═══════════════════════════════════════════
+       JAVASCRIPT
+  ═══════════════════════════════════════════ -->
+  <script>
+    // ── Navbar scroll effect ──────────────────────
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('scrolled', window.scrollY > 60);
+    }, { passive: true });
+
+    // ── Mobile nav toggle ─────────────────────────
+    const navToggle  = document.getElementById('navToggle');
+    const navLinks   = document.getElementById('navLinks');
+    const navOverlay = document.getElementById('navOverlay');
+
+    function openNav() {
+      navLinks.classList.add('open');
+      navToggle.classList.add('active');
+      navOverlay.classList.add('visible');
+      navToggle.setAttribute('aria-expanded', 'true');
+      document.body.style.overflow = 'hidden';
+    }
+    function closeNav() {
+      navLinks.classList.remove('open');
+      navToggle.classList.remove('active');
+      navOverlay.classList.remove('visible');
+      navToggle.setAttribute('aria-expanded', 'false');
+      document.body.style.overflow = '';
+    }
+
+    navToggle.addEventListener('click', () => {
+      navLinks.classList.contains('open') ? closeNav() : openNav();
+    });
+    navOverlay.addEventListener('click', closeNav);
+    navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', closeNav));
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeNav(); });
+
+    // ── Smooth scroll ─────────────────────────────
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', e => {
+        e.preventDefault();
+        const target = document.querySelector(a.getAttribute('href'));
+        if (!target) return;
+        const offset = navbar.offsetHeight + 16;
+        window.scrollTo({ top: target.getBoundingClientRect().top + window.scrollY - offset, behavior: 'smooth' });
+      });
+    });
+
+    // ── Scroll-reveal animations ──────────────────
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach((entry, i) => {
+        if (entry.isIntersecting) {
+          const delay = Number(entry.target.dataset.delay || 0);
+          setTimeout(() => entry.target.classList.add('visible'), delay);
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+
+    document.querySelectorAll('.fade-in').forEach((el, i) => {
+      el.dataset.delay = (i % 5) * 80;
+      revealObserver.observe(el);
+    });
+
+    // ── Menu tabs ─────────────────────────────────
+    document.querySelectorAll('.menu-tab').forEach(tab => {
+      tab.addEventListener('click', () => {
+        document.querySelectorAll('.menu-tab').forEach(t => t.classList.remove('active'));
+        document.querySelectorAll('.menu-content').forEach(c => c.classList.remove('active'));
+        tab.classList.add('active');
+        const pane = document.getElementById('tab-' + tab.dataset.tab);
+        if (pane) {
+          pane.classList.add('active');
+          pane.querySelectorAll('.fade-in').forEach(el => {
+            el.classList.remove('visible');
+            setTimeout(() => el.classList.add('visible'), 50);
+          });
+        }
+      });
+    });
+
+    // ── Contact form ──────────────────────────────
+    document.getElementById('contactForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const btn = document.getElementById('submitBtn');
+      btn.textContent = '✓ Nachricht gesendet!';
+      btn.style.background = 'var(--mint)';
+      btn.disabled = true;
+      setTimeout(() => {
+        btn.textContent = 'Nachricht senden ✦';
+        btn.style.background = '';
+        btn.disabled = false;
+        this.reset();
+      }, 3500);
+    });
+
+    // ── Active nav highlight ──────────────────────
+    const allSections = document.querySelectorAll('section[id]');
+    window.addEventListener('scroll', () => {
+      const scrollY = window.scrollY + navbar.offsetHeight + 80;
+      allSections.forEach(sec => {
+        if (sec.offsetTop <= scrollY && sec.offsetTop + sec.offsetHeight > scrollY) {
+          document.querySelectorAll('.nav-links a').forEach(a => a.classList.remove('active'));
+          const link = document.querySelector(`.nav-links a[href="#${sec.id}"]`);
+          if (link) link.classList.add('active');
+        }
+      });
+    }, { passive: true });
+  </script>
+</body>
+</html>
